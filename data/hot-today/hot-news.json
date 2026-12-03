@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "display_date": "03/12/2026",
+      "published_at": "2026-12-03T08:21:27.385147+00:00",
+      "title": "Google Cloud mở preview hỏi dữ liệu Bigtable, Firestore bằng hội thoại",
+      "summary": "Daily Data News ngày 03/12/2026: Google Cloud công bố ngày 02/12 bản Public Preview Conversational Analytics cho Bigtable Enterprise/Enterprise Plus và Firestore Enterprise có MongoDB compatibility. Tính năng sinh GoogleSQL cho Bigtable và MongoDB Query Language cho Firestore. Theo Google, với cơ sở dữ liệu vận hành, hệ thống chỉ tự chạy truy vấn đọc; câu lệnh và lời giải vẫn cần kiểm chứng. Tình huống đếm đơn thanh toán trong 24 giờ là minh họa biên tập, chưa được thực thi.",
+      "source": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud",
+      "video_id": "ne1n3YwLDyM",
+      "short_id": "96MFYzxivE0",
+      "image_attribution": "Tư liệu sản phẩm: Google Cloud Documentation (CC BY 4.0), cắt phần tiêu đề và nhãn Preview. https://docs.cloud.google.com/gemini/data-agents/conversational-analytics/bigtable · https://creativecommons.org/licenses/by/4.0/\nẢnh bối cảnh trung tâm dữ liệu Google tại Council Bluffs (2017): Chad Davis (CC BY 2.0), thu nhỏ và đặt vào khung ghi công. https://commons.wikimedia.org/wiki/File:Google_Data_Center,_Council_Bluffs_Iowa_(49062863796).jpg · https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
       "date": "2026-11-20",
       "display_date": "20/11/2026",
       "title": "Google Cloud mở kho ảnh và PDF cho SQL",
