@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "display_date": "03/12/2026",
+      "published_at": "2026-12-03T05:56:40.899604+00:00",
+      "title": "DR Tulu 2: Đổi nơi agent tập tìm, chi phí thay đổi thế nào?",
+      "summary": "Kỳ 03/12/2026: Ai2 dùng DR-Anything để tạo kho tìm kiếm cục bộ, bài tập và tiêu chí chấm cho DR Tulu 2. So sánh chi phí chỉ nói về truy vấn; kết quả đánh giá chưa bảo đảm hiệu quả với mọi tác vụ nghiên cứu.",
+      "source": "https://allenai.org/blog/dr-tulu2",
+      "video_id": "-7wFuO8r0sQ",
+      "short_id": "JmO2gZzwtyM"
+    },
+    {
       "date": "2026-11-23",
       "display_date": "23/11/2026",
       "title": "Apple tung FastFrames: Tạo video AI thời gian thực dưới 50ms",
