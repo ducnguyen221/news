@@ -1,0 +1,28 @@
+{
+  "date": "04/12/2026",
+  "week": "W49",
+  "range": "30/11 – 06/12/2026",
+  "tldr": "Weekly AI News tuần 49, chốt tin đến 03/12/2026, nhìn ba cập nhật qua nhu cầu thiết kế hệ AI. Clipstral của Mistral đưa ảnh, video và chữ đa ngôn ngữ vào cùng không gian embedding để truy hồi tư liệu. Amazon Ergo trên Bedrock hướng tới công việc phần mềm nhiều bước. Gemini 4 Live phục vụ tương tác giọng nói trực tiếp, còn Live Translate chuyên dịch giọng nói. Google nêu hơn 70 ngôn ngữ cho dịch tùy tích hợp; API Live đang preview. Gợi ý thực hành: chọn công cụ theo việc và kiểm bằng dữ liệu của nhóm, đo chất lượng, thời gian, chi phí hoặc độ trễ phù hợp với từng tác vụ. Các ví dụ kiểm thử trong bản tin là đề xuất, không phải kết quả benchmark.",
+  "youtube": {
+    "recap": "ZMbRXhDQIls",
+    "short": "zWvTm3t_n4w"
+  },
+  "items": [
+    {
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+    },
+    {
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    }
+  ],
+  "package_digest": "0d33889f733c3eb3367d39323bfde475ca1f205611fc43643a5e37319abc10d1"
+}
