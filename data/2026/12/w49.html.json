@@ -1,0 +1,28 @@
+{
+  "date": "05/12/2026",
+  "week": "W49",
+  "range": "30/11 – 06/12/2026",
+  "tldr": "Năm tin giúp đội dữ liệu theo dõi job chậm, chuẩn bị lộ trình Airflow, chia sẻ ngữ cảnh và thử thay đổi với Athena, Aurora.",
+  "youtube": {
+    "recap": "Zc-xDT5eFH0",
+    "short": "AVpJsLhd2bw"
+  },
+  "items": [
+    {
+      "url": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights"
+    },
+    {
+      "url": "https://docs.cloud.google.com/composer/docs/release-notes"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb/"
+    },
+    {
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
+    }
+  ],
+  "package_digest": "f9de72fe9ff83be4894b9b09081319cb691faa03370fc3e3838281a2f5b0f1b2"
+}
