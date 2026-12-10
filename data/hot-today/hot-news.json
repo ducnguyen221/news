@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "display_date": "10/12/2026",
+      "published_at": "2026-12-10T10:19:11.445601+00:00",
+      "title": "Databricks đưa metric view sang Power BI",
+      "summary": "Ngày 8/12, Databricks công bố tính năng xuất khung nhìn chỉ số Unity Catalog sang Power BI đã ra mắt chính thức. Bản tin giải thích khi nào một chỉ số được chuyển sang DAX và cách kiểm kết quả với cùng bộ lọc.",
+      "source": "https://docs.databricks.com/gcp/en/partners/bi/power-bi/publish-metric-views",
+      "video_id": "aJji8KTGyds",
+      "short_id": "WzLkegLY7GY"
+    },
+    {
       "date": "2026-12-03",
       "display_date": "03/12/2026",
       "published_at": "2026-12-03T08:21:27.385147+00:00",
