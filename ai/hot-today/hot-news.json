@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "display_date": "11/12/2026",
+      "published_at": "2026-12-11T10:17:08.860391+00:00",
+      "title": "ChatGPT chuyển sang Live, hai chế độ giọng cũ dừng",
+      "summary": "OpenAI dừng hai tùy chọn Advanced và Standard trong cài đặt giọng nói ChatGPT từ 11/12/2026. Bản tin giải thích cơ chế hội thoại Live, lịch sử, đọc to và giai đoạn chuyển tiếp của video, chia sẻ màn hình.",
+      "source": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+      "video_id": "sedPCF7a_QU",
+      "short_id": "NUyABTm1py4"
+    },
+    {
       "date": "2026-12-07",
       "display_date": "07/12/2026",
       "published_at": "2026-12-08T07:58:40.452960+00:00",
