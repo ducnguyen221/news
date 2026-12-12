@@ -1,0 +1,16 @@
+{
+  "date": "12/12/2026",
+  "week": "W50",
+  "range": "07/12 – 13/12/2026",
+  "title": "Data News tuần 50: ghi dữ liệu, tìm bảng và chạy bù",
+  "tldr": "Tổng hợp năm công bố Data, BI và hạ tầng từ 7 đến 12/12/2026: Delta Lake 4.5.0, DataHub 1.10.0, OpenMetadata 2.0.11, Dagster 1.13.33 và Graphiti 1.0.0rc1.",
+  "youtube": {
+    "recap": "fm1ltI3hkA0",
+    "short": "d2xLOmVpUkg"
+  },
+  "items": [
+    {
+      "url": "https://github.com/delta-io/delta/releases/tag/v4.5.0"
+    }
+  ]
+}
