@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-14",
+      "display_date": "14/12/2026",
+      "published_at": "2026-12-14T10:16:04.303060+00:00",
+      "title": "Parqeye giúp bạn kiểm tra tệp Parquet ngay trong terminal",
+      "summary": "Parqeye xuất hiện trong danh sách cập nhật Awesome Data Engineering tuần bắt đầu ngày 14/12/2026. Công cụ mã nguồn mở theo giấy phép MIT cho phép xem dữ liệu, cấu trúc bảng, thông tin mô tả và các nhóm dòng của tệp Parquet trong terminal. Đây là lựa chọn để kiểm tra sơ bộ tệp cục bộ trước khi phân tích.\n\nTư liệu: Parqeye, MIT, https://github.com/kaushiksrini/parqeye/blob/e05f3ddff719a6bf2ea7cf824b9ef628e7bb192a/LICENSE · Apache Parquet File Layout, Apache-2.0, https://github.com/apache/parquet-site/blob/ef2bde53d3101f1ce614f4e4d8768f4284763170/LICENSE",
+      "source": "https://github.com/kaushiksrini/parqeye",
+      "video_id": "C717NJ_44iA",
+      "short_id": "6leLUFw2qOg"
+    },
+    {
       "date": "2026-12-10",
       "display_date": "10/12/2026",
       "published_at": "2026-12-10T10:19:11.445601+00:00",
