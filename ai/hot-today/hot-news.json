@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-15",
+      "display_date": "15/12/2026",
+      "published_at": "2026-12-15T10:20:38.608291+00:00",
+      "title": "DeepSeek V4.1 Flash 1214 giảm thời gian chờ khi AI gọi nhiều công cụ",
+      "summary": "Ngày 15/12/2026, Daily AI News phân tích DeepSeek V4.1 Flash 1214 và khả năng gọi nhiều công cụ song song để giảm thời gian chờ. Theo bảng kết quả do DeepSeek công bố, điểm Terminal-Bench 4.1 tăng từ 39,2 ở bản 1017 lên 61,1 ở bản 1214. Bản tin giải thích khi nào các tác vụ có thể chạy đồng thời, giới hạn của số liệu thử nghiệm và cách đánh giá hiệu quả trên công việc thực tế của từng nhóm.\n\nTư liệu: DeepSeek-AI, model card và biểu đồ benchmark bản 1214, giấy phép MIT https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/LICENSE",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "video_id": "lZsmhteAV4g",
+      "short_id": "uAhnlOX3rcg"
+    },
+    {
       "date": "2026-12-13",
       "display_date": "13/12/2026",
       "published_at": "2026-12-13T10:21:56.475721+00:00",
