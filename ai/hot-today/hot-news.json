@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-17",
+      "display_date": "17/12/2026",
+      "published_at": "2026-12-17T10:20:06.845581+00:00",
+      "title": "Sage-Decision 1.5 có thể phân loại một phiếu hỗ trợ theo ba tiêu chí cùng lúc",
+      "summary": "InternLM giới thiệu Sage-Decision 1.5 ngày 15/12 với các phiên bản từ 0,8 đến 27 tỷ tham số. Mô hình đánh giá nhiều câu hỏi có phương án định sẵn trong cùng một lượt xử lý. Ví dụ phân loại phiếu hoàn tiền cho thấy cách chuyển lời kể của khách thành dữ liệu có cấu trúc và xác định những trường hợp cần nhân viên xem lại.\n\nTư liệu InternLM (Apache-2.0), gồm bản chụp ví dụ và phần trích bảng chính chủ giữ nguyên số liệu. https://huggingface.co/internlm/Sage-Decision-1.5-27B/blob/455842e3e4e728536369920554037de8e3df6936/LICENSE · https://github.com/InternLM/Intern-Decision/blob/f75ea70b6c8347bf5c2ce0d4271945ce31f275a8/LICENSE",
+      "source": "https://huggingface.co/internlm/Sage-Decision-1.5-27B",
+      "video_id": "YtudAoRjwII",
+      "short_id": "I6Lm5sLJgFI"
+    },
+    {
       "date": "2026-12-15",
       "display_date": "15/12/2026",
       "published_at": "2026-12-15T10:20:38.608291+00:00",
