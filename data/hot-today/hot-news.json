@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "display_date": "18/12/2026",
+      "published_at": "2026-12-18T10:17:04.629255+00:00",
+      "title": "ClickHouse trình diễn nén gzip nhiều luồng, thời gian xuất giảm từ 34,2 còn 3,7 giây",
+      "summary": "Ngày 17/12, ClickHouse trình diễn tính năng nén gzip nhiều luồng trong bản 26.12. Với gần 10 triệu dòng dữ liệu trên máy 96 lõi, thời gian xuất tốt nhất giảm từ 34,2 xuống 3,7 giây. Tệp nén trong bài thử lớn hơn khoảng 2,7%. Hiệu quả thực tế phụ thuộc vào phần cứng và khối lượng dữ liệu.\n\nTư liệu ClickHouse, Inc. (Apache-2.0). Trích slide và tệp kiểm thử chính chủ, đổi định dạng hiển thị. Giấy phép: https://github.com/ClickHouse/clickhouse-presentations/blob/eb247ff59d10b9a6dcb495e128a48fbb0f971c79/LICENSE · https://github.com/ClickHouse/ClickHouse/blob/1e08bff792b93db218c36586e47e44a155d0230b/LICENSE",
+      "source": "https://presentations.clickhouse.com/2026-release-26.12/",
+      "video_id": "cnmvPqXwyac",
+      "short_id": "vZFUeAIYFdw"
+    },
+    {
       "date": "2026-12-14",
       "display_date": "14/12/2026",
       "published_at": "2026-12-14T10:16:04.303060+00:00",
