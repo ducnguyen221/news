@@ -1,0 +1,16 @@
+{
+  "date": "19/12/2026",
+  "week": "W51",
+  "range": "14/12 – 20/12/2026",
+  "title": "Weekly Data News | Tuần 51: Từ quản lý BigQuery đến kiểm soát chất lượng dữ liệu",
+  "tldr": "Weekly Data News tuần 51, từ ngày 13 đến 19/12/2026, điểm lại năm cập nhật về quản lý và vận hành dữ liệu. BigQuery chính thức ra mắt trang Pipelines & Connections, tập trung việc quản lý kết nối, lịch chạy và theo dõi từng lượt xử lý. Databricks chính thức hỗ trợ đọc Unity Catalog view qua Iceberg REST tại các vùng thương mại, với những điều kiện về quyền truy cập và khả năng tương thích SQL. Tiện ích thử nghiệm pg_yaap 0.0.5 cho PostgreSQL 18 trở lên xử lý các truy vấn phân tích đủ điều kiện trực tiếp trên bảng heap gốc. OpenLineage 1.56.0 phân biệt bốn trạng thái kiểm tra chất lượng gồm pass, fail, error và skip. Apache Airflow 3.4.1 giới hạn phạm vi lịch sử khi dọn các trường mẫu đã render, trong khi việc bảo trì cơ sở dữ liệu định kỳ vẫn cần được duy trì.\n\nTư liệu chính chủ đã trích và ghi công. Google Cloud (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Apache Iceberg, pg_yaap, OpenLineage và Apache Airflow (Apache-2.0): https://www.apache.org/licenses/LICENSE-2.0 .",
+  "youtube": {
+    "recap": "S7PfB8qGd9Y",
+    "short": "09oVXjCaahE"
+  },
+  "items": [
+    {
+      "url": "https://docs.cloud.google.com/bigquery/docs/pipeline-connection-page"
+    }
+  ]
+}
