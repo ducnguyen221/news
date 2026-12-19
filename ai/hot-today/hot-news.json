@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-19",
+      "display_date": "19/12/2026",
+      "published_at": "2026-12-19T10:17:59.753684+00:00",
+      "title": "Glimmer 1.5 của Meta có thể trả lời câu hỏi về video ngay trên máy",
+      "summary": "Trong hồ sơ Glimmer 1.5 cập nhật ngày 18/12 UTC, Meta giới thiệu mô hình 30 tỷ tham số nhận văn bản, hình ảnh và video. Tài liệu muse-inference minh họa cách hỏi đáp về clip cục bộ bằng MLX với bản tương thích. Người dùng cần kiểm tra định dạng trọng số, bộ xử lý hình ảnh, thiết bị và bộ nhớ trước khi tải.\n\nTư liệu Meta, Apache-2.0. Trích nguyên dữ kiện từ tài liệu và bảng kết quả chính chủ, đổi định dạng hiển thị. Giấy phép: https://github.com/meta-models/muse-inference/blob/57869f069fd28eb961b3b8500c411648e1884f8e/LICENSE · https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/LICENSE",
+      "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "video_id": "Irge-ZrNoK0",
+      "short_id": "CJl7IIlZXaE"
+    },
+    {
       "date": "2026-12-17",
       "display_date": "17/12/2026",
       "published_at": "2026-12-17T10:20:06.845581+00:00",
