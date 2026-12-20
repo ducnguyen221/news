@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-20",
+      "display_date": "20/12/2026",
+      "published_at": "2026-12-20T10:21:05.349160+00:00",
+      "title": "Patroni 5.0.0 ưu tiên máy nào khi PostgreSQL gặp sự cố ở hai trung tâm dữ liệu?",
+      "summary": "Patroni 5.0.0 bổ sung khả năng khai báo vị trí vận hành cho các thành viên trong cụm PostgreSQL. Khi tự động chuyển vai trò, hệ thống ưu tiên bản sao cùng vị trí với máy chính cũ nếu các ứng viên đủ điều kiện và cập nhật ngang nhau. Bản phát hành cũng cho phép giới hạn vị trí của bản sao xác nhận ghi. Đội vận hành cần kiểm thử khả năng phục hồi và hành vi ghi khi mất máy hoặc mất cả trung tâm dữ liệu.\n\nẢnh sơ đồ © 2025 Compose, Zalando SE và Patroni Contributors. Giấy phép MIT: https://github.com/patroni/patroni/blob/b9178e7f15aca3b2d260ae6ad84adcf87aca13ec/LICENSE",
+      "source": "https://www.postgresql.org/about/news/patroni-500-released-3494/",
+      "video_id": "eaIHrnqq4bI",
+      "short_id": "t67TBGB-dyE"
+    },
+    {
       "date": "2026-12-18",
       "display_date": "18/12/2026",
       "published_at": "2026-12-18T10:17:04.629255+00:00",
