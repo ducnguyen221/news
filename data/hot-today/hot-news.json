@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-22",
+      "display_date": "22/12/2026",
+      "published_at": "2026-12-22T10:19:40.283861+00:00",
+      "title": "DataFusion Python 56.0.0 báo lỗi khi cấu hình ghi Parquet sai",
+      "summary": "DataFusion Python 56.0.0 thay đổi cách xử lý tùy chọn ghi Parquet không hợp lệ. Với statistics_enabled, giá trị sai từng có thể bị bỏ qua và thay bằng mức mặc định page. Phiên bản mới báo ValueError khi ghi. Người vận hành nên kiểm tra file mẫu, nhật ký và cơ chế cảnh báo trước khi nâng cấp.\n\nTư liệu trích từ Apache DataFusion Python, Apache-2.0. https://github.com/apache/datafusion-python/blob/56.0.0/LICENSE.txt",
+      "source": "https://projects.apache.org/project.html?datafusion-python=",
+      "video_id": "I-3MJGfhoOA",
+      "short_id": "KkCrtQwJOds"
+    },
+    {
       "date": "2026-12-20",
       "display_date": "20/12/2026",
       "published_at": "2026-12-20T10:21:05.349160+00:00",
