@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-23",
+      "display_date": "23/12/2026",
+      "published_at": "2026-12-23T10:21:35.430985+00:00",
+      "title": "Anthropic thêm tính năng nối tiếp khi AI đang viết dở báo cáo",
+      "summary": "Ngày 23/12 theo giờ Việt Nam, Anthropic phát hành Python SDK v2.25.0, bổ sung tính năng nối tiếp ở dạng beta, tùy chọn giới hạn thời gian xử lý trên máy chủ và cơ chế tự động nối tiếp theo cấu hình. Khi máy chủ cho phép, ứng dụng có thể sử dụng mã được cấp trong phản hồi trước để yêu cầu xử lý tiếp. Bài kiểm thử của thư viện minh họa cách ghép văn bản sau hai lần gián đoạn.",
+      "source": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "video_id": "DjLQp9BUoBc",
+      "short_id": "IDV3BqGqjTg"
+    },
+    {
       "date": "2026-12-19",
       "display_date": "19/12/2026",
       "published_at": "2026-12-19T10:17:59.753684+00:00",
