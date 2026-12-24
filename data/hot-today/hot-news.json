@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-24",
+      "display_date": "24/12/2026",
+      "published_at": "2026-12-24T10:20:04.548908+00:00",
+      "title": "dlt 1.34.0 giảm nguy cơ ghi trùng khi nạp lại dữ liệu vào ClickHouse",
+      "summary": "dlt 1.34.0, phát hành lúc 15:43 UTC ngày 22/12/2026, điều chỉnh cách chạy lại lượt nạp ClickHouse để giảm nguy cơ ghi trùng. Trong phép thử append dùng khóa id của đội phát triển, khi nạp lại riêng tệp thứ hai, bảng giữ nguyên sáu dòng với tùy chọn mặc định bật và tăng lên chín dòng khi tắt. Một số lượt nạp có thể chậm hơn. Bản phát hành cũng nêu giới hạn dùng merge với ReplicatedMergeTree tự quản có nhiều bản sao. ClickHouse Cloud là ngoại lệ.",
+      "source": "https://github.com/dlt-hub/dlt/releases/tag/1.34.0",
+      "video_id": "wTrKmet6PDU",
+      "short_id": "XuEBnCIi7S8"
+    },
+    {
       "date": "2026-12-22",
       "display_date": "22/12/2026",
       "published_at": "2026-12-22T10:19:40.283861+00:00",
