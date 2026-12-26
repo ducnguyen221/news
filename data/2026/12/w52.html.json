@@ -1,0 +1,16 @@
+{
+  "date": "26/12/2026",
+  "week": "W52",
+  "range": "21/12 – 27/12/2026",
+  "title": "Weekly Data News tuần 52 | Năm thay đổi trong luồng dữ liệu và cách kiểm chứng",
+  "tldr": "Weekly Data News tuần 52, từ 20 đến 26/12/2026, tổng hợp năm diễn biến về metadata của dbt, cấu trúc trang Parquet trong PyArrow, thời gian thu thập số liệu của Pulsar, kiến trúc điều phối Hex 4 và cách tìm truy vấn SQL chậm bằng OpenTelemetry trong Datasette. Bản tin phân tích phạm vi từng thay đổi, điều kiện đo và cách kiểm chứng trên hệ thống hiện có. Chốt nguồn lúc 19h04 ngày 26/12/2026, giờ Việt Nam.",
+  "youtube": {
+    "recap": "zGgcAYFH3Fg",
+    "short": "JJ7nvEV-1JY"
+  },
+  "items": [
+    {
+      "url": "https://docs.getdbt.com/docs/dbt-versions/release-notes#dbt-v2-december-2026"
+    }
+  ]
+}
