@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "display_date": "26/12/2026",
+      "published_at": "2026-12-26T10:16:09.541907+00:00",
+      "title": "Arrow Rust 60.3.0 giúp giảm sao chép khi đọc dữ liệu có sẵn trong RAM",
+      "summary": "Apache Arrow Rust 60.3.0, phát hành lúc 7 giờ 30 ngày 26/12/2026 theo giờ Việt Nam, bổ sung BufferStreamReader để đọc từng lô từ luồng Arrow IPC có sẵn trong bộ nhớ. Bộ đọc có thể tham chiếu vùng dữ liệu đầu vào nếu bố trí bộ nhớ phù hợp. Dữ liệu lệch căn chỉnh vẫn có thể cần sao chép. Hiệu quả thực tế cần được kiểm tra trên cùng dữ liệu và phần cứng.",
+      "source": "https://github.com/apache/arrow-rs/releases/tag/60.3.0",
+      "video_id": "n84AnU_Rhjw",
+      "short_id": "lzaZ7zvMDfk"
+    },
+    {
       "date": "2026-12-24",
       "display_date": "24/12/2026",
       "published_at": "2026-12-24T10:20:04.548908+00:00",
