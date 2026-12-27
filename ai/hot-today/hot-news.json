@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-27",
+      "display_date": "27/12/2026",
+      "published_at": "2026-12-27T10:19:26.224998+00:00",
+      "title": "Ling 3.3 Flash có thể giúp bạn đọc một video hướng dẫn ra sao?",
+      "summary": "Ngày 24/12, inclusionAI đưa Ling 3.3 Flash lên Hugging Face và cập nhật kho mô hình ngày 25/12. Mô hình nhận văn bản, hình ảnh và video, với cửa sổ ngữ cảnh một triệu token. Daily AI News giải thích cách mô hình lựa chọn nhóm xử lý và gợi ý cách đánh giá công cụ khi chuyển video hướng dẫn thành tài liệu từng bước.",
+      "source": "https://huggingface.co/inclusionAI/Ling-3.3-flash/blob/dc830a57e4d00d675978946b7a48f33115a6af6c/README.md",
+      "video_id": "PyJII2srcg4",
+      "short_id": "yVxBh_3vutA"
+    },
+    {
       "date": "2026-12-25",
       "display_date": "25/12/2026",
       "published_at": "2026-12-25T10:20:53.182440+00:00",
