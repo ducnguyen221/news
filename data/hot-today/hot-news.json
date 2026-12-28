@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "display_date": "28/12/2026",
+      "published_at": "2026-12-28T10:16:35.026418+00:00",
+      "title": "Vì sao số liệu hôm qua thay đổi? Polaris 1.10.0 giúp BI lần lại dữ liệu",
+      "summary": "Apache Polaris 1.10.0, công bố ngày 25/12/2026 theo giờ UTC, bổ sung khả năng chuyển yêu cầu VERSION AS OF và TIMESTAMP AS OF qua plugin Spark tới Spark catalog của Iceberg. Bản phát hành có client cho Spark 3.5 và 4.0. Nhóm BI có thể tận dụng các snapshot còn lưu để đối chiếu dữ liệu giữa hai lần chốt số, đồng thời kiểm tra riêng định nghĩa chỉ số và thời điểm làm mới dashboard.",
+      "source": "https://polaris.apache.org/downloads/1.10.0/",
+      "video_id": "8tZOhpCez2w",
+      "short_id": "37BHm7z_ypU"
+    },
+    {
       "date": "2026-12-26",
       "display_date": "26/12/2026",
       "published_at": "2026-12-26T10:16:09.541907+00:00",
