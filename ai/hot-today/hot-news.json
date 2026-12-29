@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "display_date": "29/12/2026",
+      "published_at": "2026-12-29T10:21:18.173104+00:00",
+      "title": "Tablextract dùng mô hình 39 KB để trích bảng từ PDF và HTML",
+      "summary": "Context.dev phát hành Tablextract 0.1.1 vào rạng sáng 28/12/2026 theo giờ Việt Nam. Công cụ chuyển bảng HTML và PDF có văn bản thành các bản ghi JSON có nhãn, hỗ trợ tiêu đề nhiều tầng trong ví dụ của dự án. Theo tác giả, mô hình chuyên dụng có dung lượng 39 KB. Công cụ chạy cục bộ trên Node.js hoặc trình duyệt, không cần khóa API. Người dùng cần cài thêm thư viện đọc PDF, nhận dạng chữ với bản scan và đối chiếu kết quả theo từng hàng, cột.",
+      "source": "https://github.com/context-dot-dev/tablextract/blob/78a611f0f3017e5f1e0c75e99b0837500d2e8175/README.md",
+      "video_id": "TnjJPRqE_Vk",
+      "short_id": "eaEL-NnAANo"
+    },
+    {
       "date": "2026-12-27",
       "display_date": "27/12/2026",
       "published_at": "2026-12-27T10:19:26.224998+00:00",
