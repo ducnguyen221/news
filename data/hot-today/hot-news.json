@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "display_date": "30/12/2026",
+      "published_at": "2026-12-30T10:16:19.417676+00:00",
+      "title": "Tantu cho phép duyệt thay đổi dữ liệu đồ thị trước khi gộp",
+      "summary": "Ngày 30/12/2026, Tantu giới thiệu bản thử nghiệm v0.1.0-alpha.3 với Graph Explorer và dữ liệu mẫu. Cơ sở dữ liệu đồ thị nhúng cho Rust cho phép tạo nhánh từ một phiên bản và xem trước thay đổi quan hệ trước khi gộp. Các nhánh dùng chung một tệp và quyền truy cập.",
+      "source": "https://github.com/shorterloop/tantu-core/releases/tag/v0.1.0-alpha.3",
+      "video_id": "irbvTQHa3EY",
+      "short_id": "9zhU_Sn8AAQ"
+    },
+    {
       "date": "2026-12-28",
       "display_date": "28/12/2026",
       "published_at": "2026-12-28T10:16:35.026418+00:00",
