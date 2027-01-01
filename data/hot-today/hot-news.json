@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "display_date": "01/01/2027",
+      "published_at": "2027-01-01T10:16:26.210635+00:00",
+      "title": "ClickHouse giảm thời gian chờ khi gộp dữ liệu từ nhiều bản sao",
+      "summary": "Ngày 01/01/2027, ClickHouse phát hành bản ổn định 26.12.14.7 lúc 15 giờ 57 phút giờ Việt Nam. Bộ đệm tại máy nhận truy vấn giúp các bản sao nhận nhiệm vụ đọc tiếp trong lúc dữ liệu đang được gộp. Với một truy vấn sắp theo CounterID và EventTime trên bảng hits, nhóm phát triển đo được thời gian giảm từ 437 xuống 358 mili giây. Cải tiến áp dụng cho đọc song song theo kế hoạch, theo phần đầu khóa sắp xếp và không giới hạn số dòng. Bản tin phân biệt kiểm thử cấu trúc thực thi với phép đo hiệu năng và hướng dẫn đối chiếu trên dữ liệu mẫu.",
+      "source": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.14.7-stable",
+      "video_id": "SxGKuXc5uq4",
+      "short_id": "-nordrS1d8E"
+    },
+    {
       "date": "2026-12-30",
       "display_date": "30/12/2026",
       "published_at": "2026-12-30T10:16:19.417676+00:00",
