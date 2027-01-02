@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "date": "2027-01-02",
+      "display_date": "02/01/2027",
+      "published_at": "2027-01-02T10:17:21.060247+00:00",
+      "title": "Qwen Code nhớ lựa chọn thư mục làm việc khi bạn mở lại bản nháp",
+      "summary": "Qwen Code v0.36.1 cải thiện việc mở lại bản nháp trong chế độ Managed của Web Shell. Lựa chọn thư mục làm việc Git riêng có thể được khôi phục trong cùng tab. Trước lần gửi đầu tiên, hệ thống kiểm tra lại nơi nhận, chế độ lập kế hoạch, lựa chọn phê duyệt và tệp đính kèm.",
+      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "video_id": "BlZxjqsd9Fo",
+      "short_id": "0ZX9LKlmeUY"
+    },
+    {
       "date": "2026-12-29",
       "display_date": "29/12/2026",
       "published_at": "2026-12-29T10:21:18.173104+00:00",
