@@ -1,0 +1,16 @@
+{
+  "date": "02/01/2027",
+  "week": "W53",
+  "range": "28/12 – 03/01/2027",
+  "title": "Weekly Data News tuần 53: Xóa cột Delta, hủy truy vấn MySQL và ba thay đổi vận hành",
+  "tldr": "Weekly Data News tuần 53 tổng hợp năm thay đổi từ 27/12/2026 đến 02/01/2027, chốt lúc 19h giờ Việt Nam. Kỳ này phân tích thao tác bỏ cột trong Delta Lake, quyền chạy mặc định của Superset, cơ chế hủy truy vấn MySQL trong Cube, việc chuyển sang giao diện mới của Prefect và giới hạn bộ đếm hàng đợi PostgreSQL trong Kestra. Mỗi tin gợi ý một cách kiểm tra tác động thực tế trước khi nâng cấp.",
+  "youtube": {
+    "recap": "_uT2kBTzZFU",
+    "short": "-aiDWLZnHK8"
+  },
+  "items": [
+    {
+      "url": "https://github.com/delta-io/delta-rs/releases/tag/python-v1.8.0"
+    }
+  ]
+}
